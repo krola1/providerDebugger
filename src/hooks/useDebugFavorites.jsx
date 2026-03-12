@@ -13,7 +13,7 @@ export function useDebugFavorites(componentName) {
     const status = inSync ? "!!!NOT!!!" : "OK";
 
     console.log(status, componentName, {
-      provider: favorites.length,
+      contextProvider: favorites.length,
       localStorage: stored.length,
     });
   }, [favorites, componentName]);
